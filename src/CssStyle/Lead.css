@@ -1,0 +1,16 @@
+.lead-form {
+  
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  border: 2px solid rgb(167, 165, 165);
+  border-bottom: none;
+  max-height: 70vh;    /* screen ke hisaab se */
+  overflow-y: auto;
+
+  
+}
+
+.section {
+  border: 1px solid #ddd;
+  padding: 15px;
+}

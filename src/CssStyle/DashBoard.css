@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+body{
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+
+}
+.Header-Buttons{
+    background-color: white;
+}
+.parent-container{
+    display:grid;
+    grid-template-columns:250px 1fr;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+
+}
+.nav-bar{
+    margin:"0";
+    background-color:#111F35;
+    color:#ECECEC;
+    overflow-y:scroll
+}
+
+.navbar-header{
+    margin:"0";
+    padding: 0;
+    display: grid;
+    grid-template-rows: 70px 70px 1fr;
+    
+}
+.header{
+    margin:0;
+    background-color:#ECECEC
+}
+.tabs{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    margin:0;
+    background-color:white
+}
+.dashboard-body{
+    margin:0;
+    background-color:white
+}
+.logo{
+    padding: 10px;
+    color: #ECECEC;
+    font-family:    sans-serif;
+}
+.menu-bar{
+    padding: 10px;
+}
+
+.light {
+  background-color: white;
+  color: black;
+  border: none;
+  height: 38px;
+  width: 100px;
+  
+}
+/* button.light:hover{
+  background-color: white !important;
+  color: black !important;
+  transform: translateY(-5px);
+
+} */
+.dark {
+  background-color: black;
+  color: white;
+  border: none;
+}
+/* button.dark:hover{
+  background-color: black !important;
+  color: white !important;
+  transform: translateY(-5px);
+} */
+.addIcon{
+    margin-left: 2;
+    margin-right: 1; 
+    font-size: "1.3rem"
+}
+.DashIcon{
+    margin-left: 1;
+    color: blue;
+    font-size: "1.3rem"
+}
+/* button {
+  background: transparent;
+} */
+
+button:hover {
+  background-color: black !important;
+  color: white !important;
+}
+

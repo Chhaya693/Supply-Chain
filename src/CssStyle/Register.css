@@ -1,0 +1,30 @@
+.registerForm{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+.parentRegister{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    
+}
+.paper {
+    padding: 40px;
+
+}
+
+body{
+    background-color: #EEEEEE;
+}
+p{
+
+    cursor: pointer;
+}
+img{
+    height: 60px;
+    width: 60px;
+    background-color: #FD7979;
+}

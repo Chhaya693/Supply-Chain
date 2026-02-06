@@ -1,0 +1,46 @@
+.Menu-icon{
+    margin-right: 1;
+    font-size: 20px 
+}
+.side-Icon{
+    margin-left: 105px;
+    font-size: 25px;
+    position:fixed
+}
+.sub-Menu{
+    position: relative;
+}
+.sub-Menu-list{
+    position:relative;
+    left:35px;
+    top:10px
+}
+
+.sub-menu-icon{
+    font-size: small !important;
+}
+
+.ul-supports{
+    position: relative;
+}
+.list-supports{
+    position:relative;
+    left:20px;
+    top:10px
+}
+.ul-sales{
+    position:relative
+}
+.list-sales{
+    position:relative;
+    left:20px;
+    top:10px
+}
+.ul-Entites{
+    position:relative
+}
+.list-Entites{
+    position:relative;
+    left:20px;
+    top:10px
+}

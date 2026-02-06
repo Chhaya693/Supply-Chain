@@ -1,0 +1,18 @@
+.Login{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+.LoginBox{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.Paper{
+    padding: 20px;
+}
+Button{
+    background-color: black;
+}

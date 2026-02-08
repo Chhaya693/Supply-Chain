@@ -177,6 +177,7 @@ export const Lead = () => {
                             <TextField label="Campaign Response" variant="standard" value={CampaignResponse} onChange={(e)=>setCampaignResponse(e.target.value) } />
                             <TextField label="Account" variant="standard" value={Account} onChange={(e)=>setAccount(e.target.value) } />
                             <TextField label="Contact" variant="standard" value={Contact} onChange={(e)=>setContact(e.target.value) } />
+                             <TextField label="Opportunity" variant="standard" value={Opportunity} onChange={(e)=>setOpportunity(e.target.value) }/>    
                         </div>
                         <div className="section">
                             <h3>Primary Address</h3>
@@ -199,6 +200,7 @@ export const Lead = () => {
                            <TextField label="state" variant="standard" value={State} onChange={(e)=>setState(e.target.value) }/>
                            <TextField label="country" variant="standard" value={Country} onChange={(e)=>setCountry(e.target.value) }/>
                            <TextField label="post code" variant="standard" value={PostCode} onChange={(e)=>setPostCode(e.target.value) }/>
+                            
                         </div>
                         <div className="section">
                             <h3>Description</h3>
